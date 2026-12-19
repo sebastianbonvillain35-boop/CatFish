@@ -1,4 +1,4 @@
-alert("Port by https://yukios.pages.dev")
+alert("thanks for using seb's stuff")
 var h;
 h || (h = typeof Module !== "undefined" ? Module : {});
 h.lk || (h.lk = 0);
